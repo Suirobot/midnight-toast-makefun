@@ -12,12 +12,12 @@ const OUT = "/output/entry.txt";
 // The recipe, part by part: title, bread and ingredients, then steps.
 const PARTS = [
   "MISO-HONEY MIDNIGHT TOAST",
-  "1 thick slice white bread",
+  "1 thick slice white bread (about 2 cm)",
   "4 ingredients: 1 Tbsp soft salted butter, 1 tsp white miso, 2 tsp honey, 1/4 tsp chili flakes.",
   "1. Mash butter, miso and 1 tsp honey into a smooth salty-sweet paste.",
-  "2. Spread edge to edge on the bread - no bare corners.",
-  "3. Toast 3-4 min until deep golden, bubbling and caramelised at the edges.",
-  "4. Drizzle on the last honey, scatter chili flakes. Eat hot: crisp, buttery, sweet-salty with a slow warm kick.",
+  "2. Spread edge to edge on the bread - bare corners scorch plain.",
+  "3. Toast in a dry skillet or toaster 3-4 min until deep golden and bubbling at the edges.",
+  "4. Drizzle over the last honey, scatter the chili, rest 30 seconds till glossy. Eat hot: crisp, buttery, sweet-salty, slow warm kick.",
 ];
 const LINE = PARTS.join("\n");
 
